@@ -4,10 +4,10 @@ import { useAgeGroups } from '../../hooks/useAgeGroups';
 import { Spinner } from '../ui/Spinner';
 
 const AGE_COLORS = [
+  'from-peach-100 to-peach-200',
   'from-rose-100 to-rose-200',
-  'from-lavender-100 to-lavender-200',
-  'from-sky-100 to-sky-200',
-  'from-mint-100 to-mint-200',
+  'from-warm-200 to-warm-300',
+  'from-cream-200 to-cream-300',
 ];
 
 const AGE_IMAGES = [

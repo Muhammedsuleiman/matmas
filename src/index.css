@@ -2,6 +2,43 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --cream-50: 255 248 240;
+  --cream-100: 255 239 214;
+  --cream-200: 255 228 186;
+  --cream-300: 255 216 153;
+  --cream-400: 245 230 211;
+  --cream-500: 245 230 211;
+  --warm-50: 254 252 249;
+  --warm-100: 249 237 224;
+  --warm-200: 240 220 200;
+  --warm-300: 228 203 174;
+  --warm-400: 212 184 150;
+  --warm-500: 212 184 150;
+  --peach-50: 255 245 240;
+  --peach-100: 255 224 208;
+  --peach-200: 255 202 176;
+  --peach-300: 255 180 144;
+  --peach-400: 232 150 122;
+  --peach-500: 232 150 122;
+  --rose-50: 255 245 245;
+  --rose-100: 255 224 224;
+  --rose-200: 255 202 200;
+  --rose-300: 255 180 176;
+  --rose-400: 192 128 128;
+  --rose-500: 192 128 128;
+  --bark-50: 245 240 235;
+  --bark-100: 232 221 211;
+  --bark-200: 212 196 176;
+  --bark-300: 184 160 138;
+  --bark-400: 154 126 100;
+  --bark-500: 125 100 80;
+  --bark-600: 94 74 58;
+  --bark-700: 68 53 40;
+  --bark-800: 45 34 26;
+  --bark-900: 26 19 15;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -16,8 +53,8 @@ html {
 
 body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
-  color: #2D221A;
-  background-color: #FFFDF8;
+  color: rgb(var(--bark-800));
+  background-color: rgb(var(--cream-50));
 }
 
 .font-heading {
